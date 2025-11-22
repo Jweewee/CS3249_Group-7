@@ -26,17 +26,12 @@ A warm and supportive AI journaling app that helps you process thoughts, emotion
 
 ### Installation
 
-1. **Clone and navigate to the project**
-   ```bash
-   cd dory-app
-   ```
-
-2. **Install dependencies**
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Set up environment variables**
+2. **Set up environment variables**
 
    Copy the example environment file:
    ```bash
@@ -51,12 +46,12 @@ A warm and supportive AI journaling app that helps you process thoughts, emotion
 
    **⚠️ Important Security Note**: The current setup uses `dangerouslyAllowBrowser: true` in the OpenAI client for development purposes. For production, you **must** move API calls to a backend server to keep your API keys secure.
 
-4. **Start the development server**
+3. **Start the development server**
    ```bash
    npm run dev
    ```
 
-5. **Open your browser**
+4. **Open your browser**
 
    Navigate to `http://localhost:5174/` (or the port shown in your terminal)
 
